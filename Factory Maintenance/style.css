@@ -1,0 +1,513 @@
+
+
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+}
+.sec-nav{
+    height: 80px;
+    background-color: #000000;
+}
+.wrapper{
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.nav-content{
+    display: flex;
+    justify-content: space-between;
+}
+.nav-logo{
+    height: 80px;
+    width: 120px;
+}
+.navbar-navigation{
+    display: flex;
+}
+.nav-link{
+    color: #ffffff;
+    font-size: 19.2px;
+    font-family: "Poppins", sans-serif;
+}
+.nav-link:hover{
+    color: red;
+}
+.nav-list{
+    padding-left: 10px;
+    padding-top: 25px;
+}
+.toggle-icon{
+    display: none;
+}
+.sec-1{
+    height: 900px;
+}
+.sec-1-content{
+    padding-top: 50px;
+}
+.sec-1-head{
+    font-size: 40px;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+}
+.sec-1-cnt{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 70px;
+}
+.sec-1-cnt-1:hover{
+    box-shadow: 8px 8px 10px  rgb(170, 238, 179);
+    transform: scale(1.01);
+}
+.sec-1-cnt-1{
+    height: 500px;
+    width: 300px;
+    border-style: outset;
+    border-radius: 20px;
+    border-color: 2px;
+    margin: 70px 0px  0px;
+    box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s;
+}
+/* .sec-1-cnt-1 :hover{
+    box-shadow: 10px 8px 8px  rgb(170, 238, 179);
+} */
+.sec-1-cnt-2{
+    /* background-image: url(./bigstock-Team-Foreman-Or-Team-Worker-Wo-452574807.jpg); */
+    height: 500px;
+    width: 300px;
+    border-style: outset;
+    border-radius: 20px;
+    border-color: 2px;
+    margin: 70px 0px  0px;
+    box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s;
+}
+.sec-1-cnt-2:hover{
+    box-shadow: 10px 8px 8px  rgb(62, 57, 92);
+    transform: scale(1.01);
+}
+.sec-1-cnt-3{
+    height: 500px;
+    width: 300px;
+    border-style: outset;
+    border-radius: 20px;
+    border-color: 2px;
+    margin: 70px 0px  0px;
+    box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    transition: transform 0.3s;
+}
+.sec-1-cnt-3:hover{
+    box-shadow: 10px 8px 8px  rgb(187, 118, 86);
+    transform: scale(1.01);
+}
+.sec-1-img{
+    height: 300px;
+    width: 300px;
+    border-radius: 20px;
+}
+.sec-1-cnt-head{
+    padding-top: 20px;
+    font-size: 25px;
+    color: #000000;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    color: #3353EA;
+}
+.sec-1-read-more{
+    padding-top: 30px;
+    font-size: 20px;
+    color: #000000;
+    text-align: center;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+.read-more-link{
+    color: #000000;
+}
+.read-more-link:hover{
+    color: rgb(243, 37, 65);
+}
+.sec-foot{
+    height: 45.59px;
+    background-color: #000000;
+}
+.foot-content{
+    padding-top: 10px;
+}
+.sec-foot-para{
+    text-align: center;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: "Poppins", sans-serif;
+}
+@media(max-width:575.98px){
+    .sec-nav{
+        height: auto;
+        background-color: #000000;
+    }
+    .wrapper{
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    .nav-content{
+       display: flex;
+       justify-content: space-between;
+    }
+    .nav-logo{
+        height: 60px;
+        width: 60px;
+        padding-left: 30px;
+    }
+    .navbar-navigation{
+        display: flex;
+        justify-content: space-evenly;
+        margin-right: 20px;
+    }
+    .nav-link{
+        color: #ffffff;
+        font-size: 15px;
+        font-family: "Poppins", sans-serif;
+    }
+    .nav-link:hover{
+        color: red;
+    }
+    .nav-list{
+        padding-left: 10px;
+        padding-top: 15px;
+    }
+    .sec-1{
+        height: auto;
+        background-color: #FAF7F0;
+    }
+    .sec-1-content{
+        padding-top: 20px;
+    }
+    .sec-1-head{
+        font-size: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+    }
+    .sec-1-cnt{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 25px;
+    }
+    .sec-1-cnt-1{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-2{
+        /* background-image: url(./bigstock-Team-Foreman-Or-Team-Worker-Wo-452574807.jpg); */
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-3{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  30px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-img{
+        height: 180px;
+        width: 300px;
+        border-radius: 20px;
+    }
+    .sec-1-cnt-head{
+        padding-top: 30px;
+        font-size: 20px;
+        color: #3353EA;
+        padding-top: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .sec-1-read-more{
+        padding-top: 15px;
+        font-size: 15px;
+        color: #fff;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .read-more link{
+        color: #ffffff;
+    }
+    .sec-foot{
+        height: auto;
+        background-color: #000000;
+    }
+    .foot-content{
+        padding-top: 10px;
+    }
+    .sec-foot-para{
+        text-align: center;
+        color: #ffffff;
+        font-size: 10px;
+        font-family: "Poppins", sans-serif;
+    }
+}
+@media(min-width:576px) and (max-width:767.98px){
+    .sec-nav{
+        height: auto;
+        background-color: #000000;
+    }
+    .wrapper{
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    .nav-content{
+       display: flex;
+       justify-content: space-between;
+    }
+    .nav-logo{
+        height: 60px;
+        width: 60px;
+        padding-left: 30px;
+    }
+    .navbar-navigation{
+        display: flex;
+        justify-content: space-evenly;
+        margin-right: 20px;
+    }
+    .nav-link{
+        color: #ffffff;
+        font-size: 15px;
+        font-family: "Poppins", sans-serif;
+    }
+    .nav-link:hover{
+        color: red;
+    }
+    .nav-list{
+        padding-left: 10px;
+        padding-top: 15px;
+    }
+    .sec-1{
+        height: auto;
+    }
+    .sec-1-content{
+        padding-top: 20px;
+    }
+    .sec-1-head{
+        font-size: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+    }
+    .sec-1-cnt{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 25px;
+    }
+    .sec-1-cnt-1{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-2{
+        /* background-image: url(./bigstock-Team-Foreman-Or-Team-Worker-Wo-452574807.jpg); */
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-3{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  30px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-img{
+        height: 180px;
+        width: 300px;
+        border-radius: 20px;
+    }
+    .sec-1-cnt-head{
+        padding-top: 30px;
+        font-size: 20px;
+        color: #3353EA;
+        padding-top: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .sec-1-read-more{
+        padding-top: 15px;
+        font-size: 15px;
+        color: #fff;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .read-more link{
+        color: #ffffff;
+    }
+    .sec-foot{
+        height: auto;
+        background-color: #000000;
+    }
+    .foot-content{
+        padding-top: 10px;
+    }
+    .sec-foot-para{
+        text-align: center;
+        color: #ffffff;
+        font-size: 10px;
+        font-family: "Poppins", sans-serif;
+    }
+}
+@media(min-width:768px) and (max-width:991.98px){
+    .sec-nav{
+        height: auto;
+        background-color: #000000;
+    }
+    .wrapper{
+        max-width: 100%;
+        margin: 0 auto;
+    }
+    .nav-content{
+       display: flex;
+       justify-content: space-between;
+    }
+    .nav-logo{
+        height: 60px;
+        width: 60px;
+        padding-left: 30px;
+    }
+    .navbar-navigation{
+        display: flex;
+        justify-content: space-evenly;
+        margin-right: 20px;
+    }
+    .nav-link{
+        color: #ffffff;
+        font-size: 15px;
+        font-family: "Poppins", sans-serif;
+    }
+    .nav-link:hover{
+        color: red;
+    }
+    .nav-list{
+        padding-left: 10px;
+        padding-top: 15px;
+    }
+    .sec-1{
+        height: auto;
+    }
+    .sec-1-content{
+        padding-top: 20px;
+    }
+    .sec-1-head{
+        font-size: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+    }
+    .sec-1-cnt{
+        flex-direction: column;
+        align-items: center;
+        padding-top: 25px;
+    }
+    .sec-1-cnt-1{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-2{
+        /* background-image: url(./bigstock-Team-Foreman-Or-Team-Worker-Wo-452574807.jpg); */
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  0px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-cnt-3{
+        height: 300px;
+        width: 300px;
+        border-style: outset;
+        border-radius: 20px;
+        border-color: 2px;
+        margin: 30px 0px  30px;
+        box-shadow: 5px 5px 10px rgba(255, 255, 255, 0.5);
+    }
+    .sec-1-img{
+        height: 180px;
+        width: 300px;
+        border-radius: 20px;
+    }
+    .sec-1-cnt-head{
+        padding-top: 30px;
+        font-size: 20px;
+        color: #3353EA;
+        padding-top: 20px;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .sec-1-read-more{
+        padding-top: 15px;
+        font-size: 15px;
+        color: #fff;
+        text-align: center;
+        font-family: "Poppins", sans-serif;
+        font-weight: 500;
+        transform: translateY(0px);
+    }
+    .read-more link{
+        color: #ffffff;
+    }
+    .sec-foot{
+        height: auto;
+        background-color: #000000;
+    }
+    .foot-content{
+        padding-top: 10px;
+    }
+    .sec-foot-para{
+        text-align: center;
+        color: #ffffff;
+        font-size: 10px;
+        font-family: "Poppins", sans-serif;
+    }
+}

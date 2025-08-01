@@ -1,0 +1,170 @@
+.custom-nav {
+    margin-bottom: 0;
+    padding-right: 10px;     /* Adjust right padding */
+    padding-left: 0;
+}
+.navbar{
+  background: black;     /*  linear-gradient(45deg, #FFB6C1, #FFFAF0);  black gradient */
+  border-bottom: 2px solid #ffcc00;  /* Optional: golden border */
+  padding: 2px;
+  height: 8vh;
+  display: flex;
+  align-items: center;
+}
+
+.navbar .custom-nav .nav-item a{
+    margin-left: 5px;   /* Adjust left margin */
+    margin-right: 5px;  /* Adjust margin between nav items */
+    font-size: large; 
+    color: #000000;         /* black text color for contrast */
+    background: linear-gradient(165deg, #fd8560, #e0d31c); /* Gradient background */
+    border-radius: 10px;
+    padding: 5px 10px;
+    text-decoration: none;
+    background-clip: padding-box;   /* Ensures gradient is applied within padding */
+    -webkit-background-clip: border-box;   /* Optional: If you want text gradient effect */
+}
+
+.navbar #myMenu .custom-nav .nav-item a:hover{
+   color: rgb(6, 75, 6);
+   background: #8f9719;
+}
+
+/*nav ul{*/
+/*    width: 100%;*/
+/*    justify-content: flex-end;*/
+/*    display: flex;*/
+/*}*/
+
+
+.back-image{
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;   /* Center the background image */
+    min-height: 150vh;    /* Set full height of viewport */
+  /*   color: #; Text color on top of image */
+    border-radius: 0px;
+    text-align: center;  /* Center text horizontally */
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    margin-top: 20px;
+}
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px; /* Adjust as needed */
+    right: 20px; /* Adjust as needed */
+    z-index: 1000; /* Ensures it stays above other elements */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsapp-icon {
+    width: 20px; /* Default size */
+    height: 20px; /* Default size */
+    transition: transform 0.3s ease; /* Smooth scaling transition */
+}
+
+.content{
+    position: absolute;
+    margin-top: 25px;     /* Adjust top position as needed */
+    left: 0px;     /* Adjust left position as needed */
+    padding: 30px;
+    max-width: 400px;
+    text-align: left;
+}
+
+h1{
+    color: #630c0c;
+    font-weight: bold;  
+}
+p{
+    font-size: 20px;
+}
+
+.text-right{
+    text-align: right;
+}
+
+.a:hover {
+  color: rgb(209, 17, 17);
+}
+.fi-color{
+    color: green;
+}
+.fi-color:hover{
+    color:#922234;
+}
+.myself:hover {
+      color: #5e1622;
+}
+
+
+
+
+@media only screen and (max-width: 576px){
+    
+   
+    .navbar-nav{
+        position: fixed;
+        color: #ffffff; 
+        background-color: transparent;
+        margin: 0%;
+        width: 100%;
+        left: 50%;
+        padding: 0;
+            
+    }
+    .navbar{
+        /* margin-top: 0px; */
+        height: 8vh;
+    }
+    .navbar-toggler.custom-gradient {
+        background: linear-gradient(45deg, #fd8560, #e0d31c);
+    }
+    
+    .navbar-nav li a{
+        margin: 1px 0;   /* Adjust spacing between items as needed */
+    }
+     .back-image {
+        min-height: 50vh;
+    }
+    
+    .content {
+        margin-top: 20px;
+        text-align: center;
+        padding: 0px;       
+    }
+    
+    .logo{
+        /* margin-top: 0px; */
+        margin-left: 2px;
+        height: 60px;
+        width: 120px;
+    }
+    .font-italic{
+        margin-top: 1px;  /* Add space between the h1 and the sentence */
+    }
+    .btn-spacing {
+        margin-top: 40px;  /* Space above the buttons */
+    }
+    .gradient-text {
+        font-size: 2rem;  /* Decrease font size as needed */
+        margin-top: 1px;
+    }
+}
+
+@media only screen and (max-width: 768px){
+
+    .back-image {
+        min-height: 50vh;
+    }
+    .content {
+        margin-top: 350px;
+        text-align: center;
+    }
+    .font-italic small {
+        margin-top: 5px; 
+    }
+}

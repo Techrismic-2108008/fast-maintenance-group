@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&display=swap');
+
+body, h1, h2, h3, p, ul, li {
+    margin: 0;
+    padding: 0;
+    font-family: "Dosis", sans-serif;
+    font-weight: 500;
+    box-sizing: border-box;
+}
+nav {
+    height: 60px;
+    /* other styling for your navbar */
+}
+
+/* Body styles */
+body {
+    font-family: Barlow, sans-serif;
+    background-image: url('../Images/back_5.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100%;
+    /* background-color: #f4f4f4; */
+    color: #333;
+    line-height: 1.6;
+    background-attachment: fixed;
+}
+
+/* Header styles */
+header {  
+    color: #fff;
+    text-align: center;
+}
+header h1 {
+    background: linear-gradient(45deg, #b40606, #ffcc00);  /* Set your desired background color */
+    color: #fff; /* Optional: change text color for contrast */
+    padding: 10px 20px; /* Add padding for spacing around the text */
+    margin: 20px auto;
+    display: inline-block;
+    text-align: center; /* Center the text if desired */
+    border-radius: 15px;
+}
+
+.building .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 15px;
+    background: black;
+    color: #fff;
+}
+.building .logo {
+    flex: 1;
+    margin-left: 20px;
+}
+
+.building .logo-image {
+    height: 80px;   /* Adjust height as needed */
+    width: 120px;
+    display: block;
+}
+
+/* .building .navbar .logo a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 24px;
+} */
+
+.building .navbar .nav-links {
+    display: flex;
+    margin-right: 20px;
+    gap: 20px;
+}
+.building .navbar .nav-links a{
+    font-size: 1.2rem;
+}
+
+.building .navbar .nav-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+}
+/* .building .nav-links a:hover{
+    color: #ad1032;
+} */
+.building .navbar .nav-link:hover {
+    color: #ad1010; 
+    text-decoration: underline;
+}
+
+.building h1 {
+    margin-top: 20px;
+    font-size: 30px;
+    color: black;
+    /* background: #333; */
+    padding: 5px 8px;
+}
+
+/* Main section styles */
+main {
+    padding: 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.service-category {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px 10px rgba(0, 0, 0, 0.5);
+}
+
+.service-category h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+.categories {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.category-item {
+    flex: 1;
+    min-width: 200px;
+    background: #8b8782;
+    border-radius: 8px;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 0 10px 8px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box; 
+}
+.category-item ul li{
+    margin-bottom: 20px;
+}
+.category-item i{
+    margin-left: 0.5rem;
+}
+.category-item p{
+    list-style: none;
+    text-decoration: none;
+}
+.category-item h3 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.category-item img{
+    display: block; /* Make the image a block element */
+    margin: 0 auto; /* Center the image */
+    max-width: 100%; /* Make sure the image is responsive */
+    height: auto;
+    height: 180px;
+    width: 180px;
+}
+
+.category-link {
+    color: #050505;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 2px 4px;   /* Add some padding to make the background more visible */
+    border-radius: 4px;   /* Optional: round the corners */
+    transition: background-color 0.3s ease;  /* Smooth transition */
+}
+/* .categories .category-item h3{
+    align-items: center;
+} */
+.category-link:hover {
+    color: #e40a0a;
+    text-decoration: underline;
+}
+.category-item p a:hover{
+    color: #cc0b0b;
+}
+.category-item ul {
+    font-size: 1.2rem;
+    list-style: none;
+    padding-left: 0;
+}
+
+.sub-category-link {
+    display: block;
+    /* margin-bottom: 20px; */
+    color: #2600ff;
+    text-decoration: none;
+    margin: 15px 0;
+}
+
+.sub-category-link:hover {
+    color: #cc0b0b;
+    text-decoration: underline;
+}
+
+/* Footer styles */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+footer p {
+    margin: 0;
+}
+
+
+
+
+/* Responsive Styles */
+
+@media (max-width: 768px) {
+    .building .navbar {
+        /* flex-direction: column; */
+        align-items: flex-start;
+        justify-content: center;
+    }
+    .building .navbar .logo {
+        margin-top: auto;
+        margin-bottom: auto;
+        margin-left: auto;  /* Remove margin on smaller screens */
+        margin-right: auto;
+        margin-bottom: 10px;  /* Add space below the logo */
+        /* margin-bottom: 20px; */
+    }
+   
+    .building .navbar .nav-links {
+        display: flex;
+        margin-top: 10px;
+        align-items: center;  /* Center nav links horizontally */
+        gap: 10px;   /* Space between nav links */
+        /* width: 100%;  */
+        max-width: 100%;
+        padding: 0;
+    }
+    .category-item {
+        min-width: 100%;
+        box-shadow: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .building h1 {
+        font-size: 24px;
+        padding: 5px 10px;
+    }
+    .service-category h2 {
+        font-size: 20px;
+    }
+    .categories {
+        flex-direction: column;
+        align-items: center;
+    }
+    .category-item {
+        width: 100%;
+    }
+}

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="careers.css">
+    <title>Careers</title>
+</head>
+<body>      
+    <nav class="navbar">
+        <div class="logo">
+            <img src="images/logo.png" alt="Company Logo" />
+        </div>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+
+        <ul class="nav-links" id="nav-links">
+            <li>
+                <a href="#job-search">Job Search</a>
+                <span class="dropdown-arrow" onclick="toggleDropdown()">
+                    <i class="fa-solid fa-chevron-down"></i>
+                </span>
+                <ul class="dropdown" id="job-search-dropdown">
+                    <li><a href="https://forms.gle/qizELu1bpWaVySPV9" target="_blank">Web Development</a></li>
+                    <li><a href="https://forms.gle/qizELu1bpWaVySPV9" target="_blank">Marketing/Sales</a></li>
+                    <li><a href="https://forms.gle/qizELu1bpWaVySPV9" target="_blank">HR</a></li>
+                    <li><a href="https://forms.gle/qizELu1bpWaVySPV9" target="_blank">Back-Office/Telecaller</a></li>
+                    <li><a href="https://forms.gle/qizELu1bpWaVySPV9" target="_blank">Technician</a></li>
+                </ul>
+            </li>
+                <li><a href="#what-we-do">What We Do</a></li>
+                <li><a href="#professionals">Professionals</a></li>
+                <li><a href="../index.php">Home</a></li>
+           </ul>
+    </nav>
+    <section class="intro">
+        <p>Work with us and upgrade your Career.</p>
+    </section>
+
+
+
+    <div class="features-wrapper">
+        <section class="features">
+            <h2>Why Choose Us?</h2>
+            <div class="features-container">
+                <div class="feature-unique">
+                    <h3 class="faq-title">Expertise and Experience<i class="fa-solid fa-circle-chevron-down arrow"></i></h3>
+                    <p class="faq-content">Our trained professionals bring specialized skills and extensive experience to handle various maintenance tasks efficiently and effectively, ensuring high-quality results that meet industry standards.</p>
+                </div>
+                <div class="feature-unique">
+                    <h3 class="faq-title">Time-Saving Solutions<i class="fa-solid fa-circle-chevron-down arrow"></i></h3>
+                    <p class="faq-content">Outsource maintenance tasks to us and free up your valuable time for more critical activities, allowing you to focus on what truly matters for your business growth and personal endeavors.</p>
+                </div>
+                <div class="feature-unique">
+                    <h3 class="faq-title">Cost-Effective Services<i class="fa-solid fa-circle-chevron-down arrow"></i></h3>
+                    <p class="faq-content">Prevent larger repairs with our regular maintenance plans, which not only save you money in the long run but also extend the lifespan of your equipment and improve overall efficiency.</p>
+                </div>
+                <div class="feature-unique">
+                    <h3 class="faq-title">24/7 Availability<i class="fa-solid fa-circle-chevron-down arrow"></i></h3>
+                    <p class="faq-content">We offer emergency support, ensuring you receive immediate help whenever you need it, day or night, so you can have peace of mind knowing that we are just a call away.</p>
+                </div>
+                <div class="feature-unique">
+                    <h3 class="faq-title">Customized Solutions<i class="fa-solid fa-circle-chevron-down arrow"></i></h3>
+                    <p class="faq-content">We tailor our services to meet your specific requirements, whether for routine upkeep, specialized repairs, or unique projects, ensuring a personalized approach that aligns with your goals and expectations.</p>
+                </div>
+            </div>    
+        </section> 
+    </div>  
+
+
+
+
+    <section class="what-we-do" id="what-we-do">
+        <h2>What We Do</h2>
+        <div class="card-container">
+            <div class="card development">
+                <img src="images/web_development.jfif" alt="Web Development" />
+                <h3>Web Design & Development</h3>
+                <p>We create responsive and engaging websites that enhance user experience.</p>
+            </div>
+            <div class="card marketing">
+                <img src="images/marketting.jfif" alt="Marketing/Sales" />
+                <h3>Marketing/Sales</h3>
+                <p>Our marketing strategies are tailored to meet your business goals effectively.</p>
+            </div>
+            <div class="card maintenance">
+                <img src="images/maintenance1.jfif" alt="Maintenance" />
+                <h3>Maintenance</h3>
+                <p>We give comprehensive maintenance services to ensure your systems run smoothly.</p>
+            </div>
+            <div class="card real-estate">
+                <img src="images/real_estate.jfif" alt="Real-Estate" />
+                <h3>Real Estate</h3>
+                <p>Our expert team helps you navigate the real estate market with strategic insights and personalized service.</p>
+            </div>
+            <div class="card solar">
+                <img src="images/solar.jfif" alt="Solar" />
+                <h3>Solar Power</h3>
+                <p>We offer innovative solar power solutions to help you harness renewable energy and costs.</p>
+            </div>
+        </div>
+    </section>
+  
+
+
+
+    
+    <!-- <div class="team">
+        <section class="professionals" id="professionals">
+            <h3 class="professionals-title">Meet Our Professionals</h3>
+            <div class="carousel">
+                <div class="carousel-images">
+                    <div class="slide">
+                        <img src="images/peu.jpeg" alt="Image 1">
+                        <div class="caption">Peu Das - Accountancy</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/sujan.jpeg" alt="Image 2">
+                        <div class="caption">Sujan Daluie - UI/UX Designer</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/chumki.jpeg" alt="Image 3">
+                        <div class="caption">Chumki Karmakar - HR & Telecalling</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/sudip.jpeg" alt="Image 4">
+                        <div class="caption">Sudip Ghosh - Web Developer & Design</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/tuhin.jpeg" alt="Image 5">
+                        <div class="caption">Tuhin Mallick - Marketing Executive & Developer</div>
+                    </div>
+                    <div class="slide">
+                        <img src="images/abhisek.jpg" alt="Image 6">
+                        <div class="caption">Abhisek Banerjee - Marketing & Web Designer</div>
+                    </div>
+                </div>
+            </div>
+        </section> 
+    </div> -->
+
+
+
+
+
+    <footer class="footer">
+        <div class="footer-container">
+            <p class="footer-text">© 2024 Rismic Technology. All rights reserved.</p>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/KCQbtEomSSFSEc2o/?mibextid=qi2Omg" target="_blank" class="social-icon">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/maintenance.fast?utm_source=qrigsh=MThtc3p0YXdoY3lwNA==" target="_blank" class="social-icon">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+                <a href="https://www.linkedin.com" target="_blank" class="social-icon">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://wa.me/9477925496" target="_blank" class="social-icon">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="careers.js"></script>
+
+</body>
+</html>

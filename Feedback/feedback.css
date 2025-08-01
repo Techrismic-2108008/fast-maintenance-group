@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Playfair Display", serif;
+}
+
+body{
+    background-image: url("back1.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.wrapper {
+    background: #fff;
+    padding: 2rem;
+    max-width: 576px;
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 8px 8px 30px rgba(0,0,0,0.5);
+    text-align: center;
+}
+.wrapper h3{
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+.rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    grid-gap: 0.5rem;
+    font-size: 2rem;
+    color: #f3b109;
+    margin-bottom: 2rem;
+}
+.rating .star{
+   cursor: pointer;
+}
+.rating .star.active{
+    opacity: 0;
+    animation: animate 0.5s calc(var(--i) * .1s) ease-in-out forwards;
+}
+@keyframes animate{
+    0%{
+        opacity: 0;
+        transform: scale(1);
+    }
+    50%{
+        opacity: 1;
+        transform: scale(1.2);
+    }
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+.rating .star:hover{
+    transform: scale(1.1);
+}
+textarea{
+    width: 100%;
+    background: #d1cccc;
+    padding: 1rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    resize: none;
+    margin-bottom: 0.5rem;
+}
+.btn-group {
+    display: flex;
+    grid-gap: 0.5rem;
+    align-items: center;
+}
+.btn-group .btn{
+    padding: 0.5rem 1rem;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+.btn-group .submit{
+    background: #1346ad;
+    color: #fff;
+}
+.btn-group .submit:hover{
+    background: #0158fa;
+}
+.btn-group .cancel {
+    background: #e20e0e;
+    color: #fff;
+}
+.btn-group .cancel:hover {
+    background: #9b0505;
+}
